@@ -1,6 +1,6 @@
 # Pequeños Trazos · Copies de anuncios (Meta, ABO de prueba)
 
-**Producto:** cuadernillo PDF de 104 fichas para imprimir, de 3 a 7 años. **Precio:** $19.900 (pago único).
+**Producto:** cuadernillo PDF de 104 fichas para imprimir, de 3 a 7 años. **Precio:** aporte voluntario desde $19.000 hasta $38.000 (la persona elige).
 **Destino:** WhatsApp (Click to WhatsApp). **Estructura:** 1 campaña ABO, 6 conjuntos de $5.000/día, 1 anuncio por conjunto, todo en PAUSA.
 **Público sugerido:** Colombia, mujeres y hombres de 24 a 45 años; intereses: educación infantil, preescolar, maternidad, crianza, útiles escolares. Advantage+ abierto en un conjunto de control.
 
@@ -12,6 +12,11 @@
 | 4 | I1-menos-pantalla (imagen) | Menos pantalla | Hola, ¿deseas el cuadernillo? 4 |
 | 5 | I2-104-fichas (imagen) | Todo lo que incluye | Hola, ¿deseas el cuadernillo? 5 |
 | 6 | I3-regreso-seguro (imagen) | Antes y después | Hola, ¿deseas el cuadernillo? 6 |
+| 7 | T1-tres-juegos (video con voz) | 3 juegos sin pantalla (valor) | Hola, ¿deseas el cuadernillo? 7 |
+| 8 | T2-rutina-20-minutos (video con voz) | Rutina de 20 minutos (valor) | Hola, ¿deseas el cuadernillo? 8 |
+| 9 | T3-frasco-aburrimiento (video con voz) | "Me aburro": frasco de ideas (valor) | Hola, ¿deseas el cuadernillo? 9 |
+
+> Los videos 7, 8 y 9 enseñan algo útil y después ofrecen el cuadernillo. Sirven para una segunda ronda de prueba (otra campaña ABO de 3 conjuntos) o para reemplazar los anuncios que peor rindan.
 
 ---
 
@@ -27,8 +32,8 @@ Con solo 20 minutos al día puede practicar letras, números y trazos jugando �
 ✅ Calendario de 20 días + diploma 🏆
 
 Te llega al WhatsApp en minutos. Imprímelo las veces que quieras.
-👉 Solo $19.900. Escríbenos y te lo enviamos hoy.
-**Título:** Menos pantalla, más aprendizaje · $19.900
+👉 Aporte desde $19.000 (tú eliges hasta $38.000). Escríbenos y te lo enviamos hoy.
+**Título:** Menos pantalla, más aprendizaje · aporte desde $19.000
 **Descripción:** PDF para imprimir · llega en minutos
 
 ## 2 · V2 Regreso a clases
@@ -40,7 +45,7 @@ Repasa con tus hijos antes del regreso a clases, sin estrés y desde la casa �
 ✏️ Fichas listas para imprimir, en hoja carta
 ✏️ Imprime las veces que quieras, para todos los niños de la casa 👧👦
 
-📲 Pide tu cuadernillo **Pequeños Trazos** por WhatsApp. $19.900, pago único.
+📲 Pide tu cuadernillo **Pequeños Trazos** por WhatsApp, con un aporte desde $19.000.
 **Título:** Repasa antes del regreso a clases
 **Descripción:** 104 fichas · de 3 a 7 años
 
@@ -53,7 +58,7 @@ Paso a paso: primero trazos, luego letra imprenta, después cursiva… y al fina
 🗓️ Con calendario de 20 días (20 minutos al día)
 📲 Te llega al WhatsApp en minutos
 
-Solo $19.900. Escríbenos y te lo enviamos hoy mismo.
+Aporte desde $19.000, tú eliges. Escríbenos y te lo enviamos hoy mismo.
 **Título:** Letra bonita, paso a paso
 **Descripción:** Imprenta, cursiva y diploma
 
@@ -61,23 +66,63 @@ Solo $19.900. Escríbenos y te lo enviamos hoy mismo.
 **Texto principal:**
 Menos pantalla, más letras y números 📚✏️
 104 fichas para imprimir, para niños de 3 a 7 años. Con calendario de 20 días: 20 minutos al día y listo.
-👉 $19.900 · te llega al WhatsApp en minutos.
-**Título:** Cuadernillo Pequeños Trazos · $19.900
+👉 Aporte desde $19.000 · te llega al WhatsApp en minutos.
+**Título:** Cuadernillo Pequeños Trazos · aporte desde $19.000
 
 ## 5 · I2 104 fichas
 **Texto principal:**
 Todo esto en un solo cuadernillo 👇
 ✏️ Trazos · 🌸 Vocales · 🔤 Abecedario con Ñ · 🔢 Números del 0 al 20 · 📖 Sílabas · ✍️ Cursiva · 🧩 Laberintos · 🎨 Colorear
 + calendario de 20 días + diploma 🏆
-104 fichas, imprime las veces que quieras. Solo $19.900.
+104 fichas, imprime las veces que quieras. Aporte desde $19.000 hasta $38.000, tú eliges.
 **Título:** 104 fichas listas para imprimir
 
 ## 6 · I3 Regreso seguro
 **Texto principal:**
 Que llegue al colegio repasado y seguro ✏️
 Vocales, abecedario, sílabas, números y letra cursiva en un cuadernillo para imprimir en casa.
-📲 Pídelo por WhatsApp: $19.900, pago único. Te lo enviamos en minutos.
+📲 Pídelo por WhatsApp con un aporte desde $19.000. Te lo enviamos en minutos.
 **Título:** Regreso a clases sin estrés
+
+## 7 · T1 Tres juegos sin pantalla
+**Texto principal:**
+¿Tu hijo no suelta el celular? 📱 Prueba estos 3 juegos sin pantalla hoy mismo 👇
+1️⃣ Búsqueda del tesoro de letras: escondes letras por la casa y las va encontrando 🔍
+2️⃣ Cocinar juntos y contar los ingredientes 🍎
+3️⃣ Un laberinto en papel, con premio al final 🏆
+
+¿Quieres más ideas listas? En **Pequeños Trazos** hay 104 fichas para imprimir (3 a 7 años).
+📲 Escríbenos: aporte desde $19.000, tú eliges.
+**Título:** 3 juegos sin pantalla para hoy
+**Descripción:** Fichas para imprimir · 3 a 7 años
+
+## 8 · T2 Rutina de 20 minutos
+**Texto principal:**
+Enseñarle a entretenerse sin pantallas no es quitarle el celular de golpe… es darle algo mejor 🎁
+✅ Misma hora
+✅ Misma mesa
+✅ Un lápiz bonito
+✅ Temporizador de 20 minutos
+Cuando suene, celebra lo que hizo 🎉 En una semana, él mismo te va a pedir su ficha.
+
+Las fichas ya están listas en **Pequeños Trazos**: 104 para imprimir, con calendario de 20 días.
+📲 Escríbenos por WhatsApp, aporte desde $19.000.
+**Título:** La rutina de los 20 minutos
+**Descripción:** Fichas + calendario de 20 días
+
+## 9 · T3 Frasco del aburrimiento
+**Texto principal:**
+Cuando tu hijo diga "me aburro"… no le pases el celular 🙅‍♀️
+Ten listo un **frasco del aburrimiento** con papelitos de ideas:
+🧱 Armar una torre
+❤️ Dibujar a la familia
+🌸 Colorear una ficha
+⭐ Resolver un laberinto
+Saca un papelito… ¡y a jugar! El aburrimiento es donde nace la creatividad 💡
+
+¿Quieres fichas listas para tu frasco? Pídelas en **Pequeños Trazos**, con un aporte desde $19.000.
+**Título:** El frasco del aburrimiento
+**Descripción:** Ideas sin pantalla · fichas para imprimir
 
 ---
 **Aviso en todas las piezas:** "Material educativo para practicar en casa. Uso personal y familiar."
