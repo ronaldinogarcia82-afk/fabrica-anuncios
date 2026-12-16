@@ -157,8 +157,8 @@ footer{text-align:center;color:var(--m);font-size:14px;padding:30px 20px 100px}
   <details><summary>¿Por qué es aporte y no un precio fijo?</summary><p>Porque queremos que cada familia aporte lo que sienta justo. El aporte va desde $19.000 hasta $38.000 y todos reciben exactamente el mismo cuadernillo completo.</p></details>
   <details><summary>¿Lo puedo imprimir varias veces?</summary><p>¡Sí! Es para uso personal y familiar: imprímelo para todos los niños de tu casa, las veces que quieras.</p></details>
   <details><summary>No tengo impresora, ¿me sirve?</summary><p>Sí. Lleva el PDF en tu celular a cualquier papelería y lo imprimen en minutos. También puedes imprimir solo las fichas de la semana.</p></details>
-  <details><summary>¿Cómo me llega?</summary><p>Apenas se apruebe tu pago, te llevamos a la página de descarga. Si pagas con tarjeta, también queda guardado en tu cuenta de pago para descargarlo cuando quieras.</p></details>
-  <details><summary>¿Mi pago es seguro?</summary><p>Sí. El pago se hace en una pasarela de pagos protegida; esta página nunca ve los datos de tu tarjeta ni de tu cuenta bancaria.</p></details>
+  <details><summary>¿Cómo me llega?</summary><p>Apenas se apruebe tu pago, Whop te envía un correo con el acceso y el cuadernillo queda en tu cuenta de Whop, en “Descarga tu cuadernillo”, para bajarlo cuando quieras.</p></details>
+  <details><summary>¿Mi pago es seguro?</summary><p>Sí. El pago se hace en Whop, una pasarela de pagos protegida, con Nequi, PSE, Bancolombia o tarjeta. Esta página nunca ve tus datos bancarios.</p></details>
  </div>
 </section>
 
@@ -182,8 +182,8 @@ footer{text-align:center;color:var(--m);font-size:14px;padding:30px 20px 100px}
   document.getElementById('vSel2').textContent = fmt(v);
   var w = (C.WHOP || {})[v];
   pW.href = w || '#'; pW.setAttribute('aria-disabled', !w);
-  pL.href = C.LINK_LOCAL || '#'; pL.setAttribute('aria-disabled', !C.LINK_LOCAL);
-  pL.style.display = C.LINK_LOCAL || !w ? '' : 'none';
+  var loc = C.LINK_LOCAL || w;
+  pL.href = loc || '#'; pL.setAttribute('aria-disabled', !loc);
   document.getElementById('notaLocal').style.display = C.LINK_LOCAL ? '' : 'none';
  }
  bs.forEach(function(b){ b.addEventListener('click', function(){ v = +b.dataset.v; pinta(); }); });
@@ -195,7 +195,7 @@ footer{text-align:center;color:var(--m);font-size:14px;padding:30px 20px 100px}
   };
  }
  pW.addEventListener('click', paga('whop', function(){ return !!(C.WHOP||{})[v]; }));
- pL.addEventListener('click', paga('local', function(){ return !!C.LINK_LOCAL; }));
+ pL.addEventListener('click', paga(C.LINK_LOCAL ? 'local' : 'whop', function(){ return !!(C.LINK_LOCAL || (C.WHOP||{})[v]); }));
  var visto = false, caja = document.getElementById('aporte');
  if('IntersectionObserver' in window) new IntersectionObserver(function(es){
   document.querySelector('.flota').classList.toggle('oculta', es[0].isIntersecting);

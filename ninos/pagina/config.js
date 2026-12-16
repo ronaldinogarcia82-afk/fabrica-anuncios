@@ -3,13 +3,13 @@ window.PT = {
   // Píxel de Meta de la cuenta publicitaria (cuenta los clics y las compras de los anuncios).
   PIXEL_ID: '1416660880016221',
 
-  // 💳 Whop (tarjeta débito/crédito): pega aquí el link de pago de cada aporte.
+  // 💳 Whop (Nequi, PSE, Bancolombia y tarjeta) · producto prod_DwAEmuUPedQDT: pega aquí el link de pago de cada aporte.
   //    En Whop: crea el producto "Pequeños Trazos" y un plan de PAGO ÚNICO por cada valor.
   WHOP: {
-    19000: '',
-    25000: '',
-    30000: '',
-    38000: '',
+    19000: 'https://whop.com/checkout/ch_UgimqMYhKMTTZSc/',
+    25000: 'https://whop.com/checkout/ch_HoV2PochrtMbHLO/',
+    30000: 'https://whop.com/checkout/ch_9cSw2VK0MHwDL6y/',
+    38000: 'https://whop.com/checkout/ch_AjQ6XFdcL1byS3I/',
   },
 
   // 📱 Nequi, PSE, Bancolombia (Wompi o Bold): un link de pago con "monto abierto"
