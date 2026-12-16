@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pequeños Trazos · 104 fichas para imprimir de 3 a 7 años</title>
+<meta name="description" content="Cuadernillo PDF de 104 fichas para imprimir: trazos, vocales, abecedario, números, sílabas, cursiva y juegos. Aporte voluntario desde $19.000.">
+<meta property="og:title" content="Pequeños Trazos · 104 fichas para imprimir">
+<meta property="og:description" content="Menos pantalla, más letras y números. Aporte voluntario desde $19.000.">
+<meta property="og:image" content="img/paquete.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✏️</text></svg>">
+<script src="config.js"></script>
+<script src="pixel.js"></script>
+<style>
+@font-face{font-family:Fredoka;src:url(fonts/Fredoka.woff2) format('woff2');font-weight:300 700;font-display:swap}
+@font-face{font-family:Nunito;src:url(fonts/Nunito.woff2) format('woff2');font-weight:200 900;font-display:swap}
+:root{--o:#F97316;--v:#8B5CF6;--a:#0EA5E9;--g:#16A34A;--t:#1E293B;--m:#64748B;--f:#FFF7ED}
+*{box-sizing:border-box;margin:0}
+body{font-family:Nunito,system-ui,sans-serif;color:var(--t);background:var(--f);font-size:18px;line-height:1.5}
+h1,h2,h3,.fr{font-family:Fredoka,Nunito,sans-serif;font-weight:600;line-height:1.1}
+img{max-width:100%;display:block}
+.w{max-width:1040px;margin:0 auto;padding:0 20px}
+.barra{position:sticky;top:0;z-index:9;background:var(--v);color:#fff;text-align:center;padding:9px 12px;font-weight:800;font-size:15px}
+.barra a{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--g);color:#fff;text-decoration:none;font-family:Fredoka;font-weight:600;font-size:22px;padding:16px 34px;border-radius:999px;box-shadow:0 10px 22px #16a34a40;border:0;cursor:pointer;transition:transform .15s}
+.btn:hover{transform:scale(1.03)}
+.btn[aria-disabled=true],.pagos .btn[aria-disabled=true]{background:#CBD5E1;box-shadow:none;cursor:not-allowed;transform:none}
+.hero{padding:34px 0 40px;display:grid;grid-template-columns:1.1fr 1fr;gap:34px;align-items:center}
+.hero h1{font-size:clamp(36px,5.4vw,58px)}
+.hero h1 .o{color:var(--o)}.hero h1 .v{color:var(--v)}
+.hero p{font-size:20px;color:#334155;margin:16px 0 24px}
+.marca{color:var(--v);font-family:Fredoka;font-weight:600;letter-spacing:.08em;font-size:15px;margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.chip{background:#fff;border-radius:999px;padding:8px 16px;font-weight:800;font-size:15px;box-shadow:0 4px 10px #1e293b14}
+.chip b{color:var(--g)}
+.paq{border-radius:26px;box-shadow:0 26px 50px #1e293b30}
+section{padding:46px 0}
+section h2{font-size:clamp(28px,4vw,40px);text-align:center;margin-bottom:10px}
+.sub{text-align:center;color:var(--m);max-width:640px;margin:0 auto 28px}
+.blanco{background:#fff}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.ficha{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 10px 24px #1e293b1c;text-align:center}
+.ficha div{font-family:Fredoka;font-weight:600;padding:10px;font-size:18px}
+.blanco .ficha{background:var(--f)}
+.pasos{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.paso{background:#fff;border-radius:22px;padding:24px;box-shadow:0 10px 24px #1e293b14}
+.paso .n{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;color:#fff;font-family:Fredoka;font-size:28px;margin-bottom:12px}
+.paso h3{font-size:24px;margin-bottom:6px}
+.dias{display:grid;grid-template-columns:repeat(10,1fr);gap:8px;max-width:720px;margin:0 auto}
+.dias span{background:#fff;border-radius:12px;padding:10px 0;text-align:center;font-family:Fredoka;font-weight:600;box-shadow:0 4px 10px #1e293b12}
+.dias span:nth-child(5n){background:var(--o);color:#fff}
+#aporte{background:linear-gradient(180deg,#EDE9FE,#FFF7ED)}
+.caja{max-width:620px;margin:0 auto;background:#fff;border-radius:30px;padding:30px;box-shadow:0 26px 50px #8b5cf62e;text-align:center}
+.valores{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:22px 0}
+.valores button{font-family:Fredoka;font-weight:600;font-size:26px;padding:16px 0;border-radius:20px;border:3px solid var(--v);background:#fff;color:var(--t);cursor:pointer}
+.valores button[aria-pressed=true]{background:var(--v);color:#fff;box-shadow:0 10px 20px #8b5cf655}
+.igual{background:#F0FDF4;color:#166534;border-radius:16px;padding:12px;font-weight:800;margin-bottom:20px}
+.pagos{display:flex;flex-direction:column;gap:12px}
+.pagos .btn{width:100%}
+.pagos .loc{background:#7C3AED;box-shadow:0 10px 22px #7c3aed40}
+.nota{font-size:14px;color:var(--m);margin-top:12px}
+.aviso{display:none;background:#FEF3C7;color:#92400E;border-radius:14px;padding:12px;font-size:15px;margin-top:12px}
+.seguro{display:flex;justify-content:center;gap:16px;flex-wrap:wrap;margin-top:16px;font-size:14px;color:var(--m);font-weight:700}
+details{background:#fff;border-radius:18px;padding:16px 20px;margin:0 auto 12px;max-width:760px;box-shadow:0 6px 16px #1e293b10}
+summary{font-family:Fredoka;font-weight:600;font-size:20px;cursor:pointer}
+details p{margin-top:8px;color:#334155}
+footer{text-align:center;color:var(--m);font-size:14px;padding:30px 20px 100px}
+.flota.oculta{display:none!important}
+.btn span{text-align:center}
+.flota{position:fixed;left:0;right:0;bottom:0;padding:12px;background:#ffffffee;backdrop-filter:blur(6px);display:none;justify-content:center;z-index:9;box-shadow:0 -6px 20px #1e293b14}
+@media(max-width:780px){.btn{font-size:19px;padding:15px 22px}.hero{grid-template-columns:1fr}.hero .img{order:-1}.grid{grid-template-columns:repeat(2,1fr)}.pasos{grid-template-columns:1fr}.dias{grid-template-columns:repeat(5,1fr)}.flota{display:flex}}
+</style>
+</head>
+<body>
+<div class="barra">💜 Aporte voluntario desde $19.000 · tú eliges hasta $38.000 · <a href="#aporte">Elegir mi aporte</a></div>
+
+<div class="w hero">
+ <div>
+  <div class="marca">⭐ PEQUEÑOS TRAZOS ⭐</div>
+  <h1>Menos <span class="o">pantalla</span>,<br>más <span class="v">letras y números</span> ✏️</h1>
+  <p>Un cuadernillo de <b>104 fichas para imprimir</b>, para niños de <b>3 a 7 años</b>. Con 20 minutos al día practican trazos, vocales, abecedario, números, sílabas y letra cursiva… jugando.</p>
+  <a class="btn" href="#aporte">👉 Quiero mi cuadernillo</a>
+  <div class="chips"><span class="chip"><b>✓</b> 104 fichas</span><span class="chip"><b>✓</b> Calendario de 20 días</span><span class="chip"><b>✓</b> Diploma al terminar</span><span class="chip"><b>✓</b> Imprime las veces que quieras</span></div>
+ </div>
+ <div class="img"><img class="paq" src="img/paquete.jpg" alt="Cuadernillo Pequeños Trazos con fichas de trazos, letras y números" width="800" height="1000"></div>
+</div>
+
+<section class="blanco">
+ <div class="w">
+  <h2>¿Vacaciones… y otra vez “me aburro”? 😩</h2>
+  <p class="sub">No se trata de quitarle el celular de golpe, sino de darle algo mejor. Una rutina corta, misma hora, misma mesa, un lápiz bonito y su ficha del día. Al terminar, celebran juntos.</p>
+  <div class="dias">
+   <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span>
+   <span>11</span><span>12</span><span>13</span><span>14</span><span>15</span><span>16</span><span>17</span><span>18</span><span>19</span><span>20</span>
+  </div>
+  <p class="sub" style="margin-top:16px">📅 El cuadernillo trae un <b>calendario de 20 días</b> para que sepas qué ficha toca cada día. ⏱ 20 minutos, y listo.</p>
+ </div>
+</section>
+
+<section>
+ <div class="w">
+  <h2>Todo lo que trae 📚</h2>
+  <p class="sub">Fichas claras, con ilustraciones propias y líneas guía para que escriba derechito.</p>
+  <div class="grid">
+   <div class="ficha"><img src="img/p4.jpg" alt="Ficha de trazos" loading="lazy"><div style="color:#F97316">Trazos</div></div>
+   <div class="ficha"><img src="img/p17.jpg" alt="Ficha de vocales" loading="lazy"><div style="color:#EC4899">Vocales</div></div>
+   <div class="ficha"><img src="img/p32.jpg" alt="Ficha del abecedario" loading="lazy"><div style="color:#8B5CF6">Abecedario con Ñ</div></div>
+   <div class="ficha"><img src="img/p54.jpg" alt="Ficha de números" loading="lazy"><div style="color:#0EA5E9">Números 0 a 20</div></div>
+   <div class="ficha"><img src="img/p70.jpg" alt="Ficha de sílabas" loading="lazy"><div style="color:#16A34A">Sílabas</div></div>
+   <div class="ficha"><img src="img/p82.jpg" alt="Ficha de letra cursiva" loading="lazy"><div style="color:#0D9488">Letra cursiva</div></div>
+   <div class="ficha"><img src="img/p90.jpg" alt="Laberinto" loading="lazy"><div style="color:#CA8A04">Laberintos y une los puntos</div></div>
+   <div class="ficha"><img src="img/p104.jpg" alt="Diploma" loading="lazy"><div style="color:#CA8A04">Colorear + diploma 🏆</div></div>
+  </div>
+ </div>
+</section>
+
+<section class="blanco">
+ <div class="w">
+  <h2>Así de fácil 🙌</h2>
+  <div class="pasos" style="margin-top:24px">
+   <div class="paso"><div class="n" style="background:var(--v)">1</div><h3>Eliges tu aporte</h3><p>Desde $19.000 hasta $38.000. Con cualquier valor recibes el mismo cuadernillo completo.</p></div>
+   <div class="paso"><div class="n" style="background:var(--a)">2</div><h3>Pagas seguro</h3><p>En una página de pago protegida. Nunca vemos los datos de tu tarjeta ni de tu cuenta.</p></div>
+   <div class="paso"><div class="n" style="background:var(--g)">3</div><h3>Descargas e imprimes</h3><p>Te llega el PDF en minutos. Lo imprimes en casa o en la papelería, las veces que quieras.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="aporte">
+ <div class="w">
+  <div class="caja">
+   <div class="marca">APORTE VOLUNTARIO</div>
+   <h2>¿Cuánto deseas aportar? 💜</h2>
+   <p class="sub" style="margin-bottom:0">Tú decides. Quien quiere apoyar más este trabajo, aporta más.</p>
+   <div class="valores" role="group" aria-label="Valor del aporte">
+    <button type="button" data-v="19000">$19.000</button>
+    <button type="button" data-v="25000" aria-pressed="true">$25.000</button>
+    <button type="button" data-v="30000">$30.000</button>
+    <button type="button" data-v="38000">$38.000</button>
+   </div>
+   <div class="igual">✅ Con cualquier valor: las mismas 104 fichas, calendario y diploma</div>
+   <div class="pagos">
+    <a class="btn loc" id="pLocal" href="#" rel="noopener"><span>📱 Pagar con <span id="nLocal"></span></span></a>
+    <a class="btn" id="pWhop" href="#" rel="noopener"><span>💳 Pagar con tarjeta · <span id="vSel">$25.000</span></span></a>
+   </div>
+   <div class="aviso" id="aviso"></div>
+   <p class="nota" id="notaLocal">En el pago con Nequi o PSE escribe el valor de tu aporte: <b id="vSel2">$25.000</b>.</p>
+   <div class="seguro"><span>🔒 Pago seguro</span><span>⚡ Llega en minutos</span><span>🖨 Imprime ilimitado</span></div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="w">
+  <h2>Preguntas frecuentes</h2>
+  <details><summary>¿Es un libro físico?</summary><p>No, es un cuadernillo digital en PDF. Lo descargas en minutos y lo imprimes en casa o en cualquier papelería, en blanco y negro o a color.</p></details>
+  <details><summary>¿Para qué edad es?</summary><p>Está pensado para niños de 3 a 7 años. Los más pequeños disfrutan los trazos, el colorear y las vocales; los más grandes, las sílabas y la letra cursiva.</p></details>
+  <details><summary>¿Por qué es aporte y no un precio fijo?</summary><p>Porque queremos que cada familia aporte lo que sienta justo. El aporte va desde $19.000 hasta $38.000 y todos reciben exactamente el mismo cuadernillo completo.</p></details>
+  <details><summary>¿Lo puedo imprimir varias veces?</summary><p>¡Sí! Es para uso personal y familiar: imprímelo para todos los niños de tu casa, las veces que quieras.</p></details>
+  <details><summary>No tengo impresora, ¿me sirve?</summary><p>Sí. Lleva el PDF en tu celular a cualquier papelería y lo imprimen en minutos. También puedes imprimir solo las fichas de la semana.</p></details>
+  <details><summary>¿Cómo me llega?</summary><p>Apenas se apruebe tu pago, te llevamos a la página de descarga. Si pagas con tarjeta, también queda guardado en tu cuenta de pago para descargarlo cuando quieras.</p></details>
+  <details><summary>¿Mi pago es seguro?</summary><p>Sí. El pago se hace en una pasarela de pagos protegida; esta página nunca ve los datos de tu tarjeta ni de tu cuenta bancaria.</p></details>
+ </div>
+</section>
+
+<footer>
+ <p><b>Pequeños Trazos</b> · Material educativo para practicar en casa. Uso personal y familiar.</p>
+ <p>Ilustraciones y fichas propias. Precios en pesos colombianos (COP).</p>
+</footer>
+
+<div class="flota"><a class="btn" href="#aporte" style="width:100%;max-width:440px">💜 Elegir mi aporte · desde $19.000</a></div>
+
+<script>
+(function(){
+ var C = window.PT || {}, v = 25000;
+ var fmt = function(n){ return '$' + n.toLocaleString('es-CO').replace(/,/g,'.'); };
+ var bs = document.querySelectorAll('.valores button');
+ var pW = document.getElementById('pWhop'), pL = document.getElementById('pLocal'), av = document.getElementById('aviso');
+ document.getElementById('nLocal').textContent = C.NOMBRE_LOCAL || 'Nequi · PSE';
+ function pinta(){
+  bs.forEach(function(b){ b.setAttribute('aria-pressed', +b.dataset.v === v); });
+  document.getElementById('vSel').textContent = fmt(v);
+  document.getElementById('vSel2').textContent = fmt(v);
+  var w = (C.WHOP || {})[v];
+  pW.href = w || '#'; pW.setAttribute('aria-disabled', !w);
+  pL.href = C.LINK_LOCAL || '#'; pL.setAttribute('aria-disabled', !C.LINK_LOCAL);
+  pL.style.display = C.LINK_LOCAL || !w ? '' : 'none';
+  document.getElementById('notaLocal').style.display = C.LINK_LOCAL ? '' : 'none';
+ }
+ bs.forEach(function(b){ b.addEventListener('click', function(){ v = +b.dataset.v; pinta(); }); });
+ function paga(metodo, ok){
+  return function(e){
+   if(!ok()){ e.preventDefault(); av.style.display = 'block'; av.textContent = 'Este medio de pago se está activando. Vuelve a intentarlo en unos minutos 🙏'; return; }
+   try{ localStorage.setItem('pt_aporte', JSON.stringify({v:v, m:metodo, t:Date.now()})); }catch(_){}
+   if(window.fbq) fbq('track','InitiateCheckout',{value:v,currency:'COP',content_name:'Pequeños Trazos',content_ids:['pequenos-trazos'],content_type:'product'});
+  };
+ }
+ pW.addEventListener('click', paga('whop', function(){ return !!(C.WHOP||{})[v]; }));
+ pL.addEventListener('click', paga('local', function(){ return !!C.LINK_LOCAL; }));
+ var visto = false, caja = document.getElementById('aporte');
+ if('IntersectionObserver' in window) new IntersectionObserver(function(es){
+  document.querySelector('.flota').classList.toggle('oculta', es[0].isIntersecting);
+  if(es[0].isIntersecting && !visto){ visto = true; if(window.fbq) fbq('track','ViewContent',{content_name:'Pequeños Trazos',content_ids:['pequenos-trazos'],content_type:'product',value:v,currency:'COP'}); }
+ }).observe(caja);
+ pinta();
+})();
+</script>
+</body>
+</html>

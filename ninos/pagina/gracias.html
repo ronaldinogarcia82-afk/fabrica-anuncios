@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>¡Gracias por tu aporte! · Pequeños Trazos</title>
+<script src="config.js"></script>
+<script src="pixel.js"></script>
+<style>
+@font-face{font-family:Fredoka;src:url(fonts/Fredoka.woff2) format('woff2');font-weight:300 700}
+@font-face{font-family:Nunito;src:url(fonts/Nunito.woff2) format('woff2');font-weight:200 900}
+body{margin:0;font-family:Nunito,system-ui,sans-serif;background:linear-gradient(180deg,#EDE9FE,#FFF7ED);color:#1E293B;min-height:100vh;display:grid;place-items:center;padding:20px;box-sizing:border-box}
+.c{max-width:560px;background:#fff;border-radius:30px;padding:34px 28px;text-align:center;box-shadow:0 26px 50px #8b5cf62e}
+h1{font-family:Fredoka;font-weight:600;font-size:38px;margin:8px 0}
+p{font-size:18px;line-height:1.5;color:#334155}
+.btn{display:inline-block;background:#16A34A;color:#fff;text-decoration:none;font-family:Fredoka;font-weight:600;font-size:22px;padding:16px 34px;border-radius:999px;margin:14px 0}
+.tips{text-align:left;background:#FFF7ED;border-radius:18px;padding:16px 20px;margin-top:16px}
+.tips li{margin:6px 0}
+</style>
+</head>
+<body>
+<div class="c">
+ <div style="font-size:70px">🎉</div>
+ <h1>¡Mil gracias por tu aporte!</h1>
+ <p id="msg">Tu cuadernillo <b>Pequeños Trazos</b> ya es tuyo.</p>
+ <a class="btn" id="dl" href="#" style="display:none" download>⬇ Descargar mi cuadernillo (PDF)</a>
+ <p id="whop" style="display:none">📩 Revisa tu correo: la pasarela de pago te envió el acceso para descargar el PDF. También lo encuentras en tu cuenta, en la sección de compras.</p>
+ <div class="tips"><b>Para empezar hoy:</b><ul>
+  <li>📅 Imprime el calendario de 20 días y pégalo en la nevera.</li>
+  <li>⏱ 20 minutos al día, misma hora y misma mesa.</li>
+  <li>🌟 Al terminar cada ficha, celebra lo que hizo.</li>
+ </ul></div>
+ <p style="font-size:14px;color:#64748B;margin-top:18px">Material educativo para practicar en casa. Uso personal y familiar.</p>
+</div>
+<script>
+(function(){
+ var C = window.PT || {}, q = new URLSearchParams(location.search), s = {};
+ try{ s = JSON.parse(localStorage.getItem('pt_aporte') || '{}'); }catch(_){}
+ var m = q.get('m') || s.m || 'whop', v = +(q.get('v') || s.v || 0);
+ if(m === 'local' && C.DESCARGA){ var a = document.getElementById('dl'); a.href = C.DESCARGA; a.style.display = 'inline-block'; }
+ else document.getElementById('whop').style.display = 'block';
+ // Cuenta la compra una sola vez por aporte
+ if(window.fbq && s.t && !s.ok && v){
+  fbq('track','Purchase',{value:v,currency:'COP',content_name:'Pequeños Trazos',content_ids:['pequenos-trazos'],content_type:'product'},{eventID:'pt-'+s.t});
+  s.ok = 1; try{ localStorage.setItem('pt_aporte', JSON.stringify(s)); }catch(_){}
+ }
+})();
+</script>
+</body>
+</html>
