@@ -15,6 +15,11 @@
 | 7 | T1-tres-juegos (video con voz) | 3 juegos sin pantalla (valor) | Hola, ¿deseas el cuadernillo? 7 |
 | 8 | T2-rutina-20-minutos (video con voz) | Rutina de 20 minutos (valor) | Hola, ¿deseas el cuadernillo? 8 |
 | 9 | T3-frasco-aburrimiento (video con voz) | "Me aburro": frasco de ideas (valor) | Hola, ¿deseas el cuadernillo? 9 |
+| 10 | A1-tu-decides (video con voz) | ¿Y si tú decides cuánto pagar? (aporte voluntario) | Hola, ¿deseas el cuadernillo? 10 |
+| 11 | A2-tres-pasos (video con voz) | Así de fácil: 3 pasos (aporte voluntario) | Hola, ¿deseas el cuadernillo? 11 |
+| 12 | F1-vacaciones-con-proposito (imagen) | Vacaciones con 20 minutos de propósito | Hola, ¿deseas el cuadernillo? 12 |
+| 13 | F2-todos-los-ninos (imagen) | Un solo aporte para todos los niños de la casa | Hola, ¿deseas el cuadernillo? 13 |
+| 14 | F3-tu-eliges-tu-aporte (imagen) | Tú eliges tu aporte, desde $19.000 | Hola, ¿deseas el cuadernillo? 14 |
 
 > Los videos 7, 8 y 9 enseñan algo útil y después ofrecen el cuadernillo. Sirven para una segunda ronda de prueba (otra campaña ABO de 3 conjuntos) o para reemplazar los anuncios que peor rindan.
 
@@ -123,6 +128,52 @@ Saca un papelito… ¡y a jugar! El aburrimiento es donde nace la creatividad �
 ¿Quieres fichas listas para tu frasco? Pídelas en **Pequeños Trazos**, con un aporte desde $19.000.
 **Título:** El frasco del aburrimiento
 **Descripción:** Ideas sin pantalla · fichas para imprimir
+
+## 10 · A1 ¿Y si tú decides cuánto pagar?
+**Texto principal:**
+¿Y si tú decides cuánto pagar? 💜
+El cuadernillo **Pequeños Trazos** funciona con **aporte voluntario**: tú eliges tu aporte, desde $19.000 hasta $38.000.
+✅ 104 fichas para imprimir (3 a 7 años)
+✅ Trazos, vocales, abecedario con Ñ, números, sílabas y cursiva
+✅ Calendario de 20 días + diploma 🏆
+Con cualquier valor recibes el mismo cuadernillo completo.
+📲 Escríbenos por WhatsApp y te lo enviamos hoy.
+**Título:** Aporte voluntario: tú decides
+**Descripción:** Desde $19.000 · PDF para imprimir
+
+## 11 · A2 Así de fácil, en 3 pasos
+**Texto principal:**
+Así de fácil es tener el cuadernillo **Pequeños Trazos** 👇
+1️⃣ Nos escribes por WhatsApp
+2️⃣ Eliges tu aporte voluntario, desde $19.000
+3️⃣ Te llega el PDF en minutos y lo imprimes las veces que quieras 🖨️
+Trazos, letras, números y juegos para niños de 3 a 7 años.
+📲 ¡Escríbenos ya!
+**Título:** 3 pasos y lo imprimes hoy
+**Descripción:** Aporte voluntario desde $19.000
+
+## 12 · F1 Vacaciones con propósito
+**Texto principal:**
+Estas vacaciones, 20 minutos al día con propósito ✏️
+📅 Calendario de 20 días ya armado: cada día sabes qué ficha imprimir.
+🏆 Al final, su diploma.
+104 fichas para niños de 3 a 7 años. Aporte desde $19.000, tú eliges.
+**Título:** Vacaciones con 20 minutos de propósito
+
+## 13 · F2 Para todos los niños de la casa
+**Texto principal:**
+Un solo aporte… para todos los niños de la casa 👧👦
+Imprime las fichas las veces que quieras: hermanos, primos y vecinitos de 3 a 7 años.
+📲 Te llega al WhatsApp en minutos. Aporte desde $19.000.
+**Título:** Un aporte, todos los niños de la casa
+
+## 14 · F3 Tú eliges tu aporte
+**Texto principal:**
+Tú eliges tu aporte, desde $19.000 💜
+$19.000 · $25.000 · $30.000 · $38.000 o el valor que quieras en ese rango.
+Con cualquier valor recibes el cuadernillo completo: 104 fichas para imprimir (3 a 7 años).
+Aporte por Nequi, Daviplata o Bancolombia.
+**Título:** Tú eliges tu aporte · desde $19.000
 
 ---
 **Aviso en todas las piezas:** "Material educativo para practicar en casa. Uso personal y familiar."
