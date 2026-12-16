@@ -6,10 +6,10 @@ window.PT = {
   // 💳 Whop (Nequi, PSE, Bancolombia y tarjeta) · producto prod_DwAEmuUPedQDT: pega aquí el link de pago de cada aporte.
   //    En Whop: crea el producto "Pequeños Trazos" y un plan de PAGO ÚNICO por cada valor.
   WHOP: {
-    19000: 'https://whop.com/checkout/ch_UgimqMYhKMTTZSc/',
-    25000: 'https://whop.com/checkout/ch_HoV2PochrtMbHLO/',
-    30000: 'https://whop.com/checkout/ch_9cSw2VK0MHwDL6y/',
-    38000: 'https://whop.com/checkout/ch_AjQ6XFdcL1byS3I/',
+    19000: 'https://whop.com/checkout/ch_oEcCiqCYn23YhA2/',
+    25000: 'https://whop.com/checkout/ch_RtJ56oJ5A6oA0G8/',
+    30000: 'https://whop.com/checkout/ch_9wZKMIGCggAzQ3b/',
+    38000: 'https://whop.com/checkout/ch_PDI05ZDClOErgAN/',
   },
 
   // 📱 Nequi, PSE, Bancolombia (Wompi o Bold): un link de pago con "monto abierto"
