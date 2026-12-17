@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arcana Viva · Mira el video</title>
+<meta name="description" content="No hace falta un don: el tarot se aprende con método y práctica. 2 manuales, 8 videoclases y 4 bonos. Acceso inmediato.">
+<meta property="og:title" content="Arcana Viva · Aprende a leer el tarot con método">
+<meta property="og:image" content="img/portada-manual1.jpg">
+<link rel="stylesheet" href="estilo.css">
+<script src="config.js"></script>
+<script src="pixel.js"></script>
+</head>
+<body>
+<section class="osc heroe" style="padding-bottom:40px">
+ <div class="cont">
+  <div class="marca">✦ ARCANA VIVA ✦</div>
+  <h1 style="font-size:clamp(28px,4.4vw,48px)">¿Hace falta un don para leer el tarot? <em>Mira este video</em> antes de rendirte</h1>
+  <p class="sub" style="margin-bottom:24px">En 5 minutos te muestro el método de 3 pasos para leer las 78 cartas sin memorizar.</p>
+  <div class="video">
+   <video id="vsl" playsinline preload="auto" poster="img/vsl-poster.jpg"></video>
+   <div class="sonido" id="sonido"><b>🔊 Toca para activar el sonido</b><span>El video ya empezó</span></div>
+  </div>
+  <p class="seguro" style="margin-top:18px">Sube el volumen · La oferta aparece al final del video</p>
+ </div>
+</section>
+<section class="osc tras-video oculto" id="oferta" style="padding-top:20px">
+ <div class="cont centro">
+  <div class="k">Oferta de lanzamiento</div>
+  <h2 class="t">Empieza hoy a leer el tarot <em>con método</em></h2>
+  <div class="oferta">
+   <div class="mocks">
+    <img src="img/portada-bono2.jpg" style="left:2%;top:40px;transform:rotate(-12deg)" alt="">
+    <img src="img/portada-bono3.jpg" style="right:2%;top:40px;transform:rotate(12deg)" alt="">
+    <img src="img/portada-manual2.jpg" style="left:20%;top:16px;transform:rotate(-5deg)" alt="">
+    <img src="img/portada-bono1.jpg" style="right:20%;top:16px;transform:rotate(5deg)" alt="">
+    <img src="img/portada-manual1.jpg" style="left:calc(50% - 75px);top:0;z-index:2" alt="">
+   </div>
+   <ul>
+    <li><span>Manual 1 · 22 Arcanos Mayores</span><span>US$17</span></li>
+    <li><span>Manual 2 · 56 Arcanos Menores</span><span>US$17</span></li>
+    <li><span>8 videoclases</span><span>Incluido</span></li>
+    <li><span>Bono 1 · 78 cartas de un vistazo</span><span>Incluido</span></li>
+    <li><span>Bono 2 · 21 días de práctica</span><span>Incluido</span></li>
+    <li><span>Bono 3 · 10 lecturas guiadas</span><span>Incluido</span></li>
+    <li><span>Bono 4 · Limpiezas y rituales</span><span>Incluido</span></li>
+   </ul>
+   <div class="antes">Valor normal US$<span class="pa">47</span></div>
+   <div class="ahora"><small>US$</small><span class="pr">17</span></div>
+   <div class="pago">Pago único · Acceso inmediato y para siempre</div>
+   <a class="boton comprar" href="#">Sí, quiero Arcana Viva<small>Tarjeta de crédito o débito</small></a>
+   <p class="seguro">Pago seguro procesado por Whop · Recibes el acceso en tu correo</p>
+  </div>
+ </div>
+</section>
+
+<section class="crema tras-video oculto">
+ <div class="cont angosto">
+  <div class="centro"><div class="k">Preguntas frecuentes</div><h2 class="t">Resolvemos tus dudas</h2></div>
+  <details><summary>¿Necesito saber algo de tarot antes?</summary><p>No. Arcana Viva empieza desde cero: qué es el tarot, cómo elegir tu mazo y tu primera lectura de una carta.</p></details>
+  <details><summary>¿Qué mazo necesito?</summary><p>Cualquier mazo de tarot de 78 cartas. El método funciona con cualquier baraja porque te enseña a leer símbolos, números y elementos.</p></details>
+  <details><summary>¿Cómo recibo el material?</summary><p>Apenas completas el pago, recibes un correo con el acceso. Ahí descargas los PDF y ves las videoclases desde el celular o el computador.</p></details>
+  <details><summary>¿Es un pago mensual?</summary><p>No. Es un único pago y el acceso es para siempre.</p></details>
+  <details><summary>¿El tarot predice el futuro?</summary><p>En Arcana Viva el tarot es una herramienta de reflexión y autoconocimiento: te ayuda a mirar una situación desde otros ángulos y a decidir con más calma. No garantiza resultados ni reemplaza asesoría médica, psicológica, legal o financiera.</p></details>
+  <details><summary>¿Está en español?</summary><p>Sí, todo el material y las videoclases están en español.</p></details>
+  <div class="centro" style="margin-top:34px"><a class="boton comprar" href="#oferta">Quiero aprender tarot · US$17</a></div>
+ </div>
+</section>
+
+<footer>
+ <div class="cont">✦ Arcana Viva ✦<br>Contenido de entretenimiento y autoconocimiento. No sustituye asesoría médica, psicológica, legal ni financiera. Las cartas invitan a reflexionar; no garantizan resultados.<br>Este sitio no forma parte de Meta ni está respaldado por Meta.</div>
+</footer>
+
+<div class="flot" id="flot"><a class="boton comprar" href="#oferta">Quiero Arcana Viva · US$17</a></div>
+
+<script src="app.js"></script>
+</body>
+</html>

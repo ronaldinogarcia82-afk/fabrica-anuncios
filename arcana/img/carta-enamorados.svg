@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 400" width="240" height="400">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5B2A86"/><stop offset="1" stop-color="#2A1446"/></linearGradient></defs>
+<rect x="2" y="2" width="236" height="396" rx="16" fill="url(#g)" stroke="#D4AF37" stroke-width="3"/>
+<rect x="14" y="14" width="212" height="372" rx="10" fill="none" stroke="#D4AF37" stroke-width="1.2" opacity=".8"/>
+<circle cx="40" cy="90" r="1.6" fill="#CDB8E8" opacity=".7"/><circle cx="200" cy="70" r="1.2" fill="#CDB8E8" opacity=".7"/><circle cx="60" cy="280" r="1.4" fill="#CDB8E8" opacity=".7"/><circle cx="190" cy="250" r="1.8" fill="#CDB8E8" opacity=".7"/><circle cx="120" cy="60" r="1" fill="#CDB8E8" opacity=".7"/><circle cx="30" cy="200" r="1" fill="#CDB8E8" opacity=".7"/><circle cx="210" cy="170" r="1.1" fill="#CDB8E8" opacity=".7"/>
+<text x="120.0" y="52" text-anchor="middle" font-family="Cinzel,serif" font-size="24" fill="#D4AF37">VI</text>
+<circle cx="120.0" cy="190.0" r="78" fill="none" stroke="#D4AF37" stroke-width="1.2" opacity=".6"/>
+<g transform="translate(120.0,190.0)"><path d="M0 46 C-60 6 -46 -46 0 -18 C46 -46 60 6 0 46Z" fill="#D4AF37"/></g>
+<line x1="40" y1="322" x2="200" y2="322" stroke="#D4AF37" stroke-width="1" opacity=".7"/>
+<text x="120.0" y="354" text-anchor="middle" font-family="Cinzel,serif" font-size="22" fill="#F6EFE3">Los Enamorados</text>
+</svg>
